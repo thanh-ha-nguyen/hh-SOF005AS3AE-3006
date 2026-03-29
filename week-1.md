@@ -55,7 +55,7 @@
 
 **2.  True or False: The Sprint Review is held before the Sprint Retrospective.**
 
-**Answer:** **False.** The Sprint Review happens *after* the Sprint Retrospective.
+**Answer:** **True.**
 
 **3.  True or False: The Scrum Master’s primary role is to manage the team’s workload.**
 
